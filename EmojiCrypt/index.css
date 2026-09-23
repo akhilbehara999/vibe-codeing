@@ -1,0 +1,102 @@
+/* EmojiCrypt — Premium Minimalist Security Utility Design System */
+
+:root {
+  --bg-primary: #0B0D10;
+  --surface-secondary: #111419;
+  --surface-elevated: #15181D;
+  --surface-hover: #191D23;
+  --border-subtle: #252A32;
+  --text-primary: #F1F3F5;
+  --text-secondary: #9299A5;
+  --text-muted: #626975;
+  --accent-primary: #9B7BFF;
+  --accent-hover: #AC91FF;
+  --status-success: #43C98B;
+  --status-warning: #D9A441;
+  --status-error: #E06C75;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  letter-spacing: -0.011em;
+}
+
+/* Minimalist Unobtrusive Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #252A32;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #353B46;
+}
+
+/* Clean Surfaces & Inputs */
+.surface-card {
+  background-color: #111419;
+  border: 1px solid #252A32;
+  border-radius: 10px;
+}
+
+.surface-elevated {
+  background-color: #15181D;
+  border: 1px solid #252A32;
+  border-radius: 10px;
+}
+
+.surface-input {
+  background-color: #111419;
+  border: 1px solid #252A32;
+  border-radius: 8px;
+  color: #F1F3F5;
+  transition: border-color 180ms ease-out;
+}
+
+.surface-input:focus,
+.surface-input:focus-within {
+  border-color: #9B7BFF;
+  outline: none;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #9B7BFF;
+  color: #FFFFFF;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background-color 180ms ease-out;
+}
+
+.btn-primary:hover {
+  background-color: #AC91FF;
+}
+
+.btn-secondary {
+  background-color: #15181D;
+  border: 1px solid #252A32;
+  color: #F1F3F5;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background-color 180ms ease-out, border-color 180ms ease-out;
+}
+
+.btn-secondary:hover {
+  background-color: #191D23;
+  border-color: #353B46;
+}
+
+/* Subtle transitions for state changes */
+.smooth-transition {
+  transition: all 180ms ease-out;
+}

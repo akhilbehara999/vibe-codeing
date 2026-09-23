@@ -1,150 +1,85 @@
 <div align="center">
+  <h1>⚡ FileFlow</h1>
+  <p><strong>A high-speed, privacy-first, 100% in-browser file conversion, compression, and resizing suite.</strong></p>
 
-# 🌊 FileFlow
-
-**A High-Performance, Privacy-First Client-Side File Manipulation Suite**
-
-[![Next.js](https://img.shields.io/badge/Next.js-15.x-black?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19.x-blue?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-3.x-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![WebAssembly](https://img.shields.io/badge/WebAssembly-WASM-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)](https://webassembly.org/)
-[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-
-<p align="center">
-  <strong>Convert, compress, and resize your media files instantly and securely—entirely inside your browser.</strong>
-</p>
-
-<h4>
-  <a href="#-key-pillars">Key Pillars</a> •
-  <a href="#-supported-formats">Supported Formats</a> •
-  <a href="#-tech-stack">Tech Stack</a> •
-  <a href="#-installation--setup">Setup</a> •
-  <a href="#-sharedarraybuffer--wasm">Security & WASM</a>
-</h4>
-
----
-
+  <p>
+    <a href="https://react.dev/">
+      <img src="https://img.shields.io/badge/React-19.x-61DAFB.svg?style=for-the-badge&logo=react&logoColor=black" alt="React 19" />
+    </a>
+    <a href="https://vite.dev/">
+      <img src="https://img.shields.io/badge/Vite-8.x-646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" alt="Vite 8" />
+    </a>
+    <a href="https://tailwindcss.com/">
+      <img src="https://img.shields.io/badge/TailwindCSS-v4-38B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS v4" />
+    </a>
+    <a href="https://www.typescriptlang.org/">
+      <img src="https://img.shields.io/badge/TypeScript-5.8-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+    </a>
+    <img src="https://img.shields.io/badge/Privacy-100%25%20Client--Side-43C98B.svg?style=for-the-badge&logo=shield&logoColor=white" alt="Client-Side" />
+  </p>
 </div>
 
-## 🛡️ Key Pillars
+---
 
-FileFlow is engineered to deliver serverless file-processing capabilities while adhering to modern security, privacy, and UX standards.
+## 🌟 Overview
 
-*   **🔒 Absolute Privacy:** 100% of the computation happens locally on your CPU/GPU. No files are uploaded to any server. Your data never leaves your device.
-*   **⚡ Zero-Bandwidth Rendering:** Traditional converters consume substantial upload and download bandwidth. FileFlow processes files at native memory speeds without transferring megabytes over the network.
-*   **🚀 WASM & Multi-threading:** Uses WebAssembly (via FFmpeg and WebAssembly-ready packages) to achieve near-native execution speed inside web browsers.
-*   **📦 Batch Processing:** Convert or compress multiple files simultaneously, downloading them in a single, automatically generated `.zip` archive.
+**FileFlow** is a modern, privacy-centric web application designed for lightning-fast file conversion, media compression, and image resizing—all executed **entirely within your browser**. 
+
+Unlike conventional conversion tools that transmit confidential files across the internet to remote servers or third-party APIs, FileFlow utilizes cutting-edge client-side JavaScript, WebAssembly, and Canvas engines to ensure that **zero bytes of your data ever leave your device**.
 
 ---
 
-## 🔄 Supported Formats
+## 🚀 Core Features
 
-Below is the compatibility matrix for local conversions supported by FileFlow:
+### 🔄 1. Universal In-Browser Converter
+- **Auto-Detection:** Detects MIME types and extensions automatically upon drop or selection.
+- **Dynamic Format Matrix:** Presents only strictly compatible target formats for the uploaded file.
+- **Conversion Options:** Configure image quality, PDF page ranges, delimiter styles, and markdown themes.
+- **Live Progress Stage Tracking:** Real-time feedback with cancellation support.
 
-| Category | Input Formats | Target Outputs | Engine / Processing Layer |
+### 🗜️ 2. Smart Media Compressor
+- **Real-Time Projection:** Live slider calculates projected output file size (in MB/KB) before executing.
+- **Quality & Dimension Controls:** Optimize JPEG, PNG, and WebP assets to decrease storage footprints by up to 90%.
+- **Live Side-by-Side Preview:** Inspect visual fidelity post-compression before downloading.
+
+### 📐 3. Pro Image Resizer
+- **Aspect Ratio Locking:** Maintain exact proportions or unlock for freeform custom pixel dimensions.
+- **Preset Quick-Pills:** Instant scaling presets (25%, 50%, 75%, 100%, 150%, 200%).
+- **Cross-Format Export:** Resize and simultaneously transcode between JPG, PNG, and WebP.
+
+### 📦 4. Mixed Batch Processing
+- **Heterogeneous File Support:** Upload mixed files together (e.g. PNG + PDF + XLSX).
+- **Per-File Target Selectors:** Select distinct target formats for every individual item in the queue.
+- **1-Click Group Presets:** Instantly set `All Compatible → PDF`, `All Images → WEBP`, `All PDFs → DOCX`, or `All Sheets → CSV`.
+- **ZIP Bundle Download:** Convert entire queues in batch and package output into a single `.zip` archive.
+
+### 📂 5. ZIP Archive Inspector & Extraction
+- Open and inspect the contents of `.zip` files in the browser without extraction software.
+- Preview file lists, sizes, and extract individual files directly.
+
+---
+
+## 📊 Supported Conversion Matrix
+
+| Category | Input Formats | Target Outputs | Engine / Technology |
 | :--- | :--- | :--- | :--- |
-| **Images** | `PNG`, `JPEG`, `WEBP`, `SVG`, `HEIC`, `HEIF` | `JPEG`, `PNG`, `WEBP`, `PDF`, `TXT (OCR)`, `ZIP` | Canvas API, `heic2any`, `jspdf`, `tesseract.js` |
-| **Documents** | `PDF`, `TXT`, `CSV`, `JSON`, `MD`, `HTML`, `XLSX` | `PNG`, `JPEG`, `TXT`, `CSV`, `JSON`, `XLSX`, `PDF`, `ZIP` | `pdfjs-dist`, `xlsx` (SheetJS), `marked`, `turndown` |
-| **Audio** | `MP3`, `WAV`, `OGG` | `MP3`, `WAV`, `OGG`, `ZIP` | FFmpeg WASM (Multi-threaded) |
-| **Video** | `MP4`, `WEBM` | `MP4`, `WEBM`, `MP3`, `WAV`, `OGG`, `GIF`, `ZIP` | FFmpeg WASM (Multi-threaded) |
-| **Code / Dev** | `JS`, `CSS` | Minified (`-min`), Formatted (`-fmt`), `ZIP` | `prettier`, `terser` |
+| **Images** | `PNG`, `JPG`, `JPEG`, `WEBP` | `WEBP`, `PNG`, `JPG`, `PDF` | HTML5 Canvas API + `jspdf` |
+| **Documents** | `PDF` | `DOCX`, `TXT`, `PNG`, `JPG` | `pdfjs-dist` + `docx` |
+| **Spreadsheets** | `XLSX`, `XLS`, `CSV` | `CSV`, `XLSX`, `HTML`, `PDF` | `xlsx` + `jspdf-autotable` |
+| **Text & Markup**| `MD`, `HTML`, `TXT` | `HTML`, `MD`, `TXT`, `PDF` | `marked` + `dompurify` + `jspdf` |
+| **Archives** | `ZIP` | Folder / File Extraction | `jszip` |
 
 ---
 
 ## 🛠️ Tech Stack
 
-FileFlow leverages a robust, industry-standard stack to process files client-side:
-
-```mermaid
-graph TD
-    UI[React 19 / Tailwind UI] --> Context[App Context & History Manager]
-    Context --> FileHandler[Local File Buffer]
-    FileHandler --> WASM[FFmpeg WebAssembly Core]
-    FileHandler --> JS_Engines[Client-Side Conversion Engines]
-    
-    subgraph Client-Side Conversion Engines
-        JS_Engines --> PDF[pdf.js & jsPDF]
-        JS_Engines --> OCR[Tesseract.js OCR]
-        JS_Engines --> Sheet[SheetJS xlsx]
-        JS_Engines --> Code[Terser & Prettier]
-    end
-```
-
--   **Frontend:** [Next.js 15](https://nextjs.org/) (App Router), [React 19](https://react.dev/), [TypeScript](https://www.typescriptlang.org/)
--   **CSS Framework:** [Tailwind CSS 3](https://tailwindcss.com/)
--   **Media Processing:**
-    -   `@ffmpeg/ffmpeg` & `@ffmpeg/util` (FFmpeg compiled to WebAssembly)
-    -   `heic2any` for client-side HEIC-to-JPEG transcoding
--   **OCR & Parsing:**
-    -   `tesseract.js` for on-device Optical Character Recognition
-    -   `pdfjs-dist` & `jspdf` for document processing and generation
-    -   `xlsx` (SheetJS) for spreadsheet manipulation
-    -   `marked` & `turndown` for HTML-to-Markdown and Markdown-to-HTML rendering
--   **Code Processing:**
-    -   `terser` for code minification
-    -   `prettier` for formatting
--   **Archiving:**
-    -   `jszip` for client-side ZIP archive assembly
-
----
-
-## 🚀 Installation & Setup
-
-### Prerequisites
-- [Node.js](https://nodejs.org/) (v18.17.0 or higher recommended)
-- `npm` or `yarn` / `pnpm`
-
-### Quick Start
-
-1.  **Clone the repository:**
-    ```bash
-    git clone https://github.com/akhilbehara999/FileFlow.git
-    cd FileFlow
-    ```
-
-2.  **Install dependencies:**
-    ```bash
-    npm install
-    ```
-
-3.  **Run the development server:**
-    ```bash
-    npm run dev
-    ```
-
-4.  **Open the App:**
-    Navigate to [http://localhost:3000](http://localhost:3000) inside your web browser.
-
----
-
-## 🔒 SharedArrayBuffer & WASM
-
-Because FileFlow runs **FFmpeg WebAssembly** inside the browser, it requires high-performance multi-threading capabilities. Browsers restrict the usage of `SharedArrayBuffer` (which multi-threading depends on) unless specific security headers are configured.
-
-In `next.config.mjs`, the following headers are set automatically to allow multi-threading:
-
-```javascript
-async headers() {
-  return [
-    {
-      source: '/:path*',
-      headers: [
-        {
-          key: 'Cross-Origin-Opener-Policy',
-          value: 'same-origin',
-        },
-        {
-          key: 'Cross-Origin-Embedder-Policy',
-          value: 'require-corp',
-        },
-      ],
-    },
-  ];
-}
-```
-
-> [!IMPORTANT]
-> If you are deploying the application to custom environments (e.g. Nginx, Cloudflare Pages, Vercel, or Netlify), make sure to configure your deployment settings to inject these COOP/COEP headers. Otherwise, audio and video conversions will fail to load.
+- **Framework:** React 19 + TypeScript + Vite 8
+- **Styling:** Tailwind CSS v4 (`@tailwindcss/vite`) + Lucide Icons
+- **PDF Engine:** `pdfjs-dist` (Mozilla PDF.js) & `jspdf` / `jspdf-autotable`
+- **Spreadsheet Engine:** SheetJS (`xlsx`)
+- **Word Document Engine:** `docx`
+- **Archive Engine:** `jszip` & `file-saver`
+- **Markdown & Security:** `marked` + `dompurify`
 
 ---
 
@@ -153,29 +88,63 @@ async headers() {
 ```
 FileFlow/
 ├── src/
-│   ├── app/                # Next.js pages, layouts, and route definitions
-│   ├── components/         # Premium, responsive Tailwind UI components
-│   ├── context/            # Global context (App state, conversion history)
-│   ├── data/               # Static datasets and tool color mappings
-│   ├── services/           # core business modules (conversion, compression)
-│   ├── styles/             # Tailwind theme configurations and custom styling
-│   └── utils/              # Client-side decoders, encoders, and formatting utils
-├── next.config.mjs         # Custom Webpack configuration & COOP/COEP headers
-├── tailwind.config.js      # Custom animations, variables, and typography rules
-└── tsconfig.json           # Global TypeScript settings
+│   ├── components/
+│   │   ├── about/              # Interactive feature & creator guide modal
+│   │   ├── batch/              # Mixed-format batch conversion queue
+│   │   ├── compressor/         # Live size projection image compressor
+│   │   ├── conversion-options/ # Specialized options for Image, PDF, Sheets, Text
+│   │   ├── conversion-progress/# Animated progress state & stage indicators
+│   │   ├── file-card/          # Detected file metadata display
+│   │   ├── format-selector/    # Supported target formats picker
+│   │   ├── layout/             # Responsive sidebar & navigation
+│   │   ├── resizer/            # Aspect-locked canvas image resizer
+│   │   ├── result-view/        # Post-conversion preview & download cards
+│   │   └── uploader/           # Drag-and-drop file upload zone
+│   ├── converters/             # Modular conversion handlers (image, pdf, sheet, text, zip)
+│   ├── detection/              # File type & MIME signature detection
+│   ├── registry/               # Supported format conversion registry
+│   ├── types/                  # TypeScript interface definitions
+│   ├── utils/                  # Download triggers, history, and size formatting
+│   ├── App.tsx                 # Core application controller
+│   └── index.css               # Tailwind CSS v4 styles
+├── package.json
+└── vite.config.ts
 ```
 
 ---
 
-## 🤝 Contributing
+## ⚙️ Local Development
 
-Contributions make the open-source community an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+### Prerequisites
+- [Node.js](https://nodejs.org/) (v18 or higher)
+- NPM, Yarn, or PNPM
 
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+### Installation & Run
+
+1. **Clone or navigate to the directory:**
+   ```bash
+   cd FileFlow
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Start the local development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. **Open in browser:**
+   ```
+   http://localhost:5173
+   ```
+
+5. **Build for production:**
+   ```bash
+   npm run build
+   ```
 
 ---
 
@@ -185,10 +154,10 @@ Contributions make the open-source community an amazing place to learn, inspire,
 - **Academic Level:** B.Tech 4th Year Student (Artificial Intelligence & Data Science)
 - **Department:** Artificial Intelligence & Data Science (AI & DS)
 - **Institution:** Chaitanya Engineering College, Kommadi, Visakhapatnam
-- **Portfolio:** [akhilbehara999.github.io/my-portfolio](https://akhilbehara999.github.io/my-portfolio/)
+- **Portfolio:** [https://akhil-portfolio-rho.vercel.app/](https://akhil-portfolio-rho.vercel.app/)
 
 ---
 
-## 📄 License
+## 🤝 Contributing & License
 
-Distributed under the MIT License. See `LICENSE` for more information.
+This project is open-source under the **MIT License**. Contributions, feature suggestions, and pull requests are welcome!

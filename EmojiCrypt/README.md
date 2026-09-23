@@ -1,23 +1,19 @@
 <div align="center">
-  <img src="public/favicon.svg" alt="EmojiCrypt Logo" width="120" />
-  <h1>✨ EmojiCrypt ✨</h1>
-  <p><strong>A secure, modern, and playful AES-256-GCM encryption tool featuring a premium Obsidian & Aurora aesthetic.</strong></p>
-  
+  <h1>🔐 EmojiCrypt</h1>
+  <p><strong>Military-grade cryptographic engine transforming sensitive data into deterministic emoji ciphers entirely client-side.</strong></p>
 
-[**🚀 Live Demo**](https://akhilbehara999.github.io/EmojiCrypt/) 
-    
-
-  
   <p>
     <a href="https://react.dev/">
-      <img src="https://img.shields.io/badge/React-19-blue.svg?style=for-the-badge&logo=react" alt="React" />
+      <img src="https://img.shields.io/badge/React-19.x-61DAFB.svg?style=for-the-badge&logo=react&logoColor=black" alt="React 19" />
     </a>
-    <a href="https://tailwindcss.com/">
-      <img src="https://img.shields.io/badge/TailwindCSS-v3-38B2AC.svg?style=for-the-badge&logo=tailwind-css" alt="TailwindCSS" />
+    <a href="https://vite.dev/">
+      <img src="https://img.shields.io/badge/Vite-6.x-646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" alt="Vite 6" />
     </a>
     <a href="https://www.typescriptlang.org/">
-      <img src="https://img.shields.io/badge/TypeScript-Ready-3178C6.svg?style=for-the-badge&logo=typescript" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/TypeScript-5.8-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
     </a>
+    <img src="https://img.shields.io/badge/Privacy-100%25%20Zero--Knowledge-43C98B.svg?style=for-the-badge&logo=shield&logoColor=white" alt="Zero-Knowledge" />
+    <img src="https://img.shields.io/badge/Ciphers-8%20Engines-9B7BFF.svg?style=for-the-badge" alt="8 Ciphers" />
   </p>
 </div>
 
@@ -25,67 +21,122 @@
 
 ## 🌟 Overview
 
-**EmojiCrypt** is an open-source, client-side encryption application that transforms plain text into unique, obfuscated strings. Moving beyond just emojis, EmojiCrypt map structures now support Numbers, Mixed Alphabets, and recognizable Words—allowing you to obscure sensitive data behind creative, unsuspicious, or heavily structured text patterns.
+**EmojiCrypt** is an open-source, privacy-first cryptographic studio that encrypts plain text into innocuous, visually fun, and fully reversible **emoji ciphers**. Built on a **zero-knowledge architecture**, all encryption and decryption operations execute 100% within the user's browser—guaranteeing that secret keys, passphrases, and plaintexts never touch a remote server, external API, or third-party database.
 
-Featuring a completely redesigned, premium "Glassmorphic Dark Mode" interface built with Tailwind CSS and smooth micro-interactions powered by Framer Motion.
+Whether you're concealing passwords, transmitting sensitive messages across social channels, or studying cryptographic mechanisms, EmojiCrypt pairs industrial-strength security with an ultra-sleek, cyberpunk terminal aesthetic.
+
+---
 
 ## 🚀 Key Features
 
-### 🔒 Military-Grade Cryptography
-- Powered by **Crypto-JS**, executing zero-knowledge **AES-256-GCM** encryption entirely in your browser. 
-- No data is ever transmitted to or stored on a server. Your secrets stay yours.
+### 🛡️ 8 Cryptographic Ciphers
+Choose between industry-standard block and stream ciphers depending on your security needs:
+- **AES-256 (Default):** Military-grade Advanced Encryption Standard with 256-bit key length and 14 transformation rounds.
+- **Blowfish:** Bruce Schneier's high-speed symmetric block cipher with key-dependent S-boxes (up to 448 bits).
+- **Triple DES (3DES):** EDE triple-stage block cipher (168-bit effective key length).
+- **DES:** Classic Data Encryption Standard Feistel network (56-bit).
+- **Rabbit & Rabbit Legacy:** High-performance stream ciphers vetted by the European eSTREAM portfolio (128-bit).
+- **RC4 & RC4Drop:** High-throughput stream ciphers with customizable initial keystream discard.
 
-### 🎨 Premium UI/UX Experience
-- **Obsidian & Aurora Aesthetic**: A sophisticated, dark-mode-first framework with shimmering mesh gradients, dynamic orbs, and glassmorphic panels.
-- **Tactile Interactions**: Seamless transitions, animated segment controls, and glowing digital vault effects.
-- **Custom Typography**: Styled with `Space Grotesk` and `Plus Jakarta Sans` for maximum readability and a futuristic tech-forward feel.
+### 🎭 Bijective Emoji Mapping Space
+- Maps 64 Base64 characters (`A-Z`, `a-z`, `0-9`, `+`, `/`) and padding (`=`) onto a curated 65-token Unicode emoji space.
+- Fully deterministic and 100% reversible: `Plaintext ⇄ Base64 Ciphertext ⇄ Emoji Cipher`.
+- Supports interchangeable Emoji Themes (Cyberpunk, Galactic, Classic, Fantasy, Nature).
 
-### 🎭 Versatile Obfuscation Maps
-Transform your Base64 encrypted strings into entirely new alphabets using the built-in configuration presets:
-1. **Emojis**: (Default) The classic, playful sequence of varied emojis.
-2. **Numbers**: Transform data into what appears to be numeric coordinates or serial codes.
-3. **Mix Alphabets**: Shift the standard character sets into highly obfuscated, randomized cases.
-4. **Words**: Disguise your ciphertext as a sequence of simple vocabulary words (e.g., `river sword cloud arrow`).
+### 📱 Built-in QR Scanner & Generator
+- **QR Export:** Instant generation of high-contrast QR codes encoding your encrypted emoji payload.
+- **Live Camera Scanner:** Decodes QR codes in real-time from webcam or mobile camera feeds.
+- **Image Upload:** Upload QR code screenshots directly to decode and decrypt instantly.
 
-### 🛠 Powerful Utilities
-- **QR Code Integration**: Quickly generate and scan encrypted payload QR codes for seamless desktop-to-mobile handoffs.
-- **Secure File Support**: Upload and decrypt raw `.txt` files containing payloads, and export decrypted secure outputs in one click.
-- **Smart History**: Maintains a strictly local, session-based history of your recent encryption actions for fast retrieval.
-- **Clipboard Cleaner**: Background auto-clear functionality ensures copied decrypted messages are securely wiped from your device's clipboard.
-
----
-
-## 💻 Tech Stack
-
-- **Framework:** React 19 + TypeScript + Vite
-- **Styling:** Tailwind CSS (Custom theme configurations, noise grain textures, glass utilities)
-- **Animations:** Framer Motion (State-driven layouts, spring physics, dynamic morphing)
-- **Cryptography:** Crypto-JS (AES algorithms)
-- **Icons:** Lucide React
+### 🔒 Zero-Knowledge & Ephemeral Memory
+- **No Remote Telemetry:** No backend servers, no analytics trackers, and no external network calls.
+- **Auto-Clearing Clipboard:** Configurable clipboard timeout (5s, 15s, 30s, 60s) to prevent sensitive credential exposure.
+- **Password Strength Analyzer:** Live entropy calculations analyzing passphrase strength, character variety, and crack resistance.
 
 ---
 
-## 🛠️ Run Locally
+## 🔬 Cryptographic Specifications
 
-You can spin up EmojiCrypt securely on your own hardware in seconds.
+| Cipher | Category | Key Size | Block / Stream Size | Security Profile |
+| :--- | :--- | :--- | :--- | :--- |
+| **AES-256** | Block Cipher | 256 bits (32 bytes) | 128-bit block (16 bytes) | 🟢 Military Grade |
+| **Blowfish** | Block Cipher | 32 to 448 bits (Variable) | 64-bit block (8 bytes) | 🟣 High Security |
+| **TripleDES** | Block Cipher | 168 bits (3 × 56-bit keys) | 64-bit block (8 bytes) | 🟡 Legacy Standard |
+| **Rabbit** | Stream Cipher | 128 bits (16 bytes) | Continuous 128-bit state | 🟣 High Security |
+| **DES** | Block Cipher | 56 bits | 64-bit block (8 bytes) | ⚪ Historical / Academic |
+| **RC4 / RC4Drop** | Stream Cipher | Variable (40 to 2048 bits) | Byte-by-byte keystream | ⚪ Historical / Academic |
 
-**Prerequisites:** [Node.js](https://nodejs.org/) installed on your machine.
+---
 
-1. **Clone the repo:**
-   ```bash
-   git clone https://github.com/akhilbehara999/EmojiCrypt.git
-   ```
-2. **Navigate to the directory:**
+## 🛠️ Tech Stack
+
+- **Core Framework:** React 19 + TypeScript + Vite 6
+- **Cryptography Engine:** `crypto-js` (AES, Blowfish, 3DES, DES, Rabbit, RC4, PBKDF2)
+- **Styling:** Vanilla CSS & Tailwind utility classes with custom Obsidian/Cyberpunk tokens
+- **QR Toolkit:** `qrcode` (SVG / Canvas rendering) & `jsqr` (Real-time camera feed computer vision)
+- **Icons & Motion:** `lucide-react` & `framer-motion`
+
+---
+
+## 📂 Project Structure
+
+```
+EmojiCrypt/
+├── components/             # React UI components
+│   ├── AboutModal.tsx      # Deep dive cipher guide & algorithm specs
+│   ├── CipherSelector.tsx  # Interactive algorithm picker with badges
+│   ├── ClipboardToast.tsx  # Ephemeral clipboard security toast
+│   ├── KeySelector.tsx     # Custom emoji theme & key map selector
+│   ├── PasswordStrengthMeter.tsx # Real-time entropy evaluator
+│   ├── QRModal.tsx         # QR generation & export modal
+│   ├── QRScanner.tsx       # Live camera and image drop QR reader
+│   └── SingleCardStudio.tsx# Core unified encrypt/decrypt card
+├── contexts/               # App state & clipboard timers
+├── hooks/                  # Custom React hooks (scanner, timers, storage)
+├── utils/                  # Core cryptographic logic
+│   ├── cipher.ts           # Encryption, decryption & Base64-to-Emoji mapping
+│   ├── cipherDetails.ts    # Comprehensive theoretical cipher docs
+│   ├── constants.ts        # 65-token Unicode emoji maps & Base64 tables
+│   └── translations.ts     # Multi-language string tables
+├── App.tsx                 # Root application wrapper
+├── index.html              # HTML5 entry with security headers
+├── package.json            # Tooling & dependencies
+└── vite.config.ts          # Vite bundler configuration
+```
+
+---
+
+## ⚙️ Local Development
+
+### Prerequisites
+- [Node.js](https://nodejs.org/) (v18 or higher)
+- NPM, Yarn, or PNPM
+
+### Installation & Run
+
+1. **Clone or navigate to the directory:**
    ```bash
    cd EmojiCrypt
    ```
-3. **Install dependencies:**
+
+2. **Install dependencies:**
    ```bash
    npm install
    ```
-4. **Start the Vite development server:**
+
+3. **Start the development server:**
    ```bash
    npm run dev
+   ```
+
+4. **Open in browser:**
+   ```
+   http://localhost:5173
+   ```
+
+5. **Build for production:**
+   ```bash
+   npm run build
    ```
 
 ---
@@ -96,16 +147,10 @@ You can spin up EmojiCrypt securely on your own hardware in seconds.
 - **Academic Level:** B.Tech 4th Year Student (Artificial Intelligence & Data Science)
 - **Department:** Artificial Intelligence & Data Science (AI & DS)
 - **Institution:** Chaitanya Engineering College, Kommadi, Visakhapatnam
-- **Portfolio:** [akhilbehara999.github.io/my-portfolio](https://akhilbehara999.github.io/my-portfolio/)
-
-**Project Vision**: To tear down the intimidating barriers of traditional cryptography tools and prove that high-end security and breathtaking design can coexist perfectly.
-
-## 🤝 Contributing
-
-This is a totally open-source endeavor under the MIT License! If you want to refine components, add new obfuscation maps, or contribute to performance optimizations, feel free to open a Pull Request.
+- **Portfolio:** [https://akhil-portfolio-rho.vercel.app/](https://akhil-portfolio-rho.vercel.app/)
 
 ---
 
-<div align="center">
-  <p>Secure. Playful. Unbreakable.</p>
-</div>
+## 🤝 Contributing & License
+
+This project is licensed under the **MIT License**. Contributions, bug reports, and pull requests are welcome!

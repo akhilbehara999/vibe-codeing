@@ -113,7 +113,7 @@ qrix/
 - **Academic Level:** B.Tech 4th Year Student (Artificial Intelligence & Data Science)
 - **Department:** Artificial Intelligence & Data Science (AI & DS)
 - **Institution:** Chaitanya Engineering College, Kommadi, Visakhapatnam
-- **Portfolio:** [akhilbehara999.github.io/my-portfolio](https://akhilbehara999.github.io/my-portfolio/)
+- **Portfolio:** [https://akhil-portfolio-rho.vercel.app/](https://akhil-portfolio-rho.vercel.app/)
 
 ---
 

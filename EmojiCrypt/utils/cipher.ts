@@ -1,21 +1,67 @@
-
 import CryptoJS from 'crypto-js';
 import { BASE64_CHARS, DEFAULT_MAP } from './constants';
 
+export type CipherAlgorithm = 
+  | 'AES' 
+  | 'Blowfish' 
+  | 'TripleDES' 
+  | 'DES' 
+  | 'Rabbit' 
+  | 'RC4' 
+  | 'RC4Drop' 
+  | 'RabbitLegacy';
+
+export interface CipherAlgorithmInfo {
+  id: CipherAlgorithm;
+  name: string;
+  description: string;
+  category: 'Block' | 'Stream';
+  keySize: string;
+}
+
+export const CIPHER_ALGORITHMS: CipherAlgorithmInfo[] = [
+  { id: 'AES', name: 'AES-256', description: 'Advanced Encryption Standard', category: 'Block', keySize: '256-bit' },
+  { id: 'Blowfish', name: 'Blowfish', description: 'Schneier symmetric block cipher', category: 'Block', keySize: 'Up to 448-bit' },
+  { id: 'TripleDES', name: 'Triple DES (3DES)', description: 'Triple Data Encryption Standard', category: 'Block', keySize: '168-bit' },
+  { id: 'DES', name: 'DES', description: 'Classic Data Encryption Standard', category: 'Block', keySize: '56-bit' },
+  { id: 'Rabbit', name: 'Rabbit', description: 'High-speed eSTREAM stream cipher', category: 'Stream', keySize: '128-bit' },
+  { id: 'RC4', name: 'RC4', description: 'Rivest Cipher 4 stream cipher', category: 'Stream', keySize: 'Variable' },
+  { id: 'RC4Drop', name: 'RC4Drop', description: 'RC4 with initial keystream drop', category: 'Stream', keySize: 'Variable' },
+  { id: 'RabbitLegacy', name: 'Rabbit Legacy', description: 'Original Rabbit specification', category: 'Stream', keySize: '128-bit' },
+];
+
 /**
- * Encrypts a string using AES and then converts the Base64 ciphertext into emojis using a specific map.
+ * Returns the corresponding CryptoJS cipher object
  */
-export const encryptToEmojis = (text: string, secret: string, customMap: string[] = DEFAULT_MAP): string => {
+const getCipherEngine = (algorithm: CipherAlgorithm = 'AES') => {
+  const engine = (CryptoJS as any)[algorithm];
+  if (!engine) {
+    console.warn(`Cipher ${algorithm} not found, falling back to AES`);
+    return CryptoJS.AES;
+  }
+  return engine;
+};
+
+/**
+ * Encrypts a string using a selected cipher algorithm and converts ciphertext Base64 to emojis.
+ */
+export const encryptToEmojis = (
+  text: string, 
+  secret: string, 
+  customMap: string[] = DEFAULT_MAP,
+  algorithm: CipherAlgorithm = 'AES'
+): string => {
   if (!text) throw new Error("Message text cannot be empty.");
   if (!secret) throw new Error("Password cannot be empty.");
   if (customMap.length !== 65) throw new Error("Invalid Encryption Key configuration.");
 
   try {
-    // 1. Encrypt with AES
-    // This produces a salted, OpenSSL-compatible ciphertext string in Base64 format
-    const encrypted = CryptoJS.AES.encrypt(text, secret).toString();
+    const cipherEngine = getCipherEngine(algorithm);
+    
+    // 1. Encrypt with chosen algorithm
+    const encrypted = cipherEngine.encrypt(text, secret).toString();
 
-    // 2. Map Base64 characters to string tokens using the provided map
+    // 2. Map Base64 characters to emoji tokens using provided map
     let tokens = [];
     for (let i = 0; i < encrypted.length; i++) {
       const char = encrypted[i];
@@ -35,9 +81,14 @@ export const encryptToEmojis = (text: string, secret: string, customMap: string[
 };
 
 /**
- * Decrypts an emoji string back to the original text using the secret and a specific map.
+ * Decrypts an emoji string back to original text using selected algorithm and secret.
  */
-export const decryptFromEmojis = (emojiString: string, secret: string, customMap: string[] = DEFAULT_MAP): string => {
+export const decryptFromEmojis = (
+  emojiString: string, 
+  secret: string, 
+  customMap: string[] = DEFAULT_MAP,
+  algorithm: CipherAlgorithm = 'AES'
+): string => {
   if (!emojiString) throw new Error("Cipher text cannot be empty.");
   if (!secret) throw new Error("Password cannot be empty.");
   if (customMap.length !== 65) throw new Error("Invalid Decryption Key configuration.");
@@ -48,22 +99,19 @@ export const decryptFromEmojis = (emojiString: string, secret: string, customMap
     throw new Error("Input text is empty or contains only whitespace.");
   }
 
-  // Support spaced formats (words, numbers, mix alphabets) and non-spaced backward compatibility
   let emojiArray: string[] = [];
   if (trimmed.includes(' ') || trimmed.includes('\n')) {
     emojiArray = trimmed.split(/\s+/);
   } else {
-    emojiArray = Array.from(trimmed); // fallback for continuous strings
+    emojiArray = Array.from(trimmed);
   }
   
-  // strict check: Are there emojis in the input that don't exist in our map?
   const invalidEmojis = emojiArray.filter(char => !customMap.includes(char));
-  
   if (invalidEmojis.length > 0) {
     const uniqueBadChars = Array.from(new Set(invalidEmojis)).slice(0, 5).join(' ');
     throw new Error(
-      `Input contains characters not found in the selected Key (${uniqueBadChars}...). ` +
-      `Ensure you are using the EXACT same Emoji Key used for encryption.`
+      `Input contains characters not found in selected Key (${uniqueBadChars}...). ` +
+      `Ensure you are using the EXACT same Key Schema used for encryption.`
     );
   }
 
@@ -77,37 +125,32 @@ export const decryptFromEmojis = (emojiString: string, secret: string, customMap
       }
     }
 
-    // 3. Decrypt with AES
-    const bytes = CryptoJS.AES.decrypt(base64String, secret);
+    // 3. Decrypt with chosen algorithm
+    const cipherEngine = getCipherEngine(algorithm);
+    const bytes = cipherEngine.decrypt(base64String, secret);
     
     // Convert to UTF-8
     let originalText = '';
-    
     try {
       originalText = bytes.toString(CryptoJS.enc.Utf8);
     } catch (e) {
-      // CryptoJS throws 'Malformed UTF-8 data' if the bytes are garbage (wrong password)
-      throw new Error("Decryption failed. Incorrect Password or Wrong Emoji Key.");
+      throw new Error("Decryption failed. Incorrect Password, Algorithm, or Key Schema.");
     }
 
-    // If text is empty after decryption, it usually means the key/password was wrong
-    // and the resulting bytes didn't form valid UTF-8 strings.
     if (!originalText) {
-      throw new Error("Decryption failed. Incorrect Password or Wrong Emoji Key.");
+      throw new Error("Decryption failed. Incorrect Password, Algorithm, or Key Schema.");
     }
 
     return originalText;
 
   } catch (error: any) {
-    // Re-throw known validation errors
     if (error.message.includes("Input contains") || 
         error.message.includes("Input text is empty") ||
         error.message.includes("Decryption failed")) {
       throw error;
     }
 
-    // Catch-all for other crypto library errors
     console.error("Decryption error details:", error);
-    throw new Error("Decryption failed. Verify your password and key.");
+    throw new Error("Decryption failed. Verify your password, algorithm, and key schema.");
   }
 };

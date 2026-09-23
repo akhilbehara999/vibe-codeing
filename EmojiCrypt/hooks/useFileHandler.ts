@@ -1,4 +1,4 @@
-import { useRef } from 'react';
+import React, { useRef } from 'react';
 
 export const useFileHandler = (onFileRead: (content: string) => void) => {
   const fileInputRef = useRef<HTMLInputElement>(null);

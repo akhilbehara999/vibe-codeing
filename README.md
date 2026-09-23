@@ -1,156 +1,160 @@
 <div align="center">
-  <h1>🚀 VibeCoding Suite</h1>
-  <p><strong>A Premium, High-Performance Suite of Privacy-First Client-Side Web Utilities</strong></p>
+  <h1>✨ VibeCoding Workspace</h1>
+  <p><strong>My personal creative development workspace housing vibe-coded web apps, tools, and interactive experiments.</strong></p>
 
   <p>
     <a href="https://react.dev/">
-      <img src="https://img.shields.io/badge/React-19.x-blue.svg?style=for-the-badge&logo=react" alt="React" />
+      <img src="https://img.shields.io/badge/React-19.x-61DAFB.svg?style=for-the-badge&logo=react&logoColor=black" alt="React 19" />
     </a>
-    <a href="https://nextjs.org/">
-      <img src="https://img.shields.io/badge/Next.js-15.x-black.svg?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+    <a href="https://vite.dev/">
+      <img src="https://img.shields.io/badge/Vite-Bundler-646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
     </a>
     <a href="https://tailwindcss.com/">
-      <img src="https://img.shields.io/badge/TailwindCSS-v3%20%26%20v4-38B2AC.svg?style=for-the-badge&logo=tailwind-css" alt="TailwindCSS" />
-    </a>
-    <a href="https://webassembly.org/">
-      <img src="https://img.shields.io/badge/WebAssembly-WASM-654FF0.svg?style=for-the-badge&logo=webassembly" alt="WebAssembly" />
+      <img src="https://img.shields.io/badge/TailwindCSS-v4-38B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS v4" />
     </a>
     <a href="https://www.typescriptlang.org/">
-      <img src="https://img.shields.io/badge/TypeScript-Ready-3178C6.svg?style=for-the-badge&logo=typescript" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/TypeScript-5.8-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
     </a>
+    <img src="https://img.shields.io/badge/VibeCoding-Active%20Lab-FF6B6B.svg?style=for-the-badge" alt="VibeCoding" />
   </p>
 
   <h4>
-    <a href="#-workspace-overview">Workspace Overview</a> •
-    <a href="#-projects-comparison">Comparison</a> •
-    <a href="#-project-breakdown">Project Details</a> •
-    <a href="#-quick-start">Setup & Installation</a> •
-    <a href="#-developer-information">Developer Profile</a>
+    <a href="#-about-this-workspace">About Workspace</a> •
+    <a href="#-featured-apps--projects">Featured Projects</a> •
+    <a href="#-projects-overview">Comparison Matrix</a> •
+    <a href="#-quick-start">Run Locally</a> •
+    <a href="#-developer-profile">Developer Profile</a>
   </h4>
 </div>
 
 ---
 
-## 📂 Workspace Overview
+## 🌌 About This Workspace
 
-The **VibeCoding Suite** is an elite monorepo workspace containing three privacy-first, serverless utility applications. By shifting all heavy operations (such as media conversion, character recognition, scanning, and encryption) to the client side, these tools eliminate bandwidth costs, deliver lightning-fast responses, and ensure absolute user data privacy.
+Welcome to **VibeCoding**! This repository is my personal workspace, sandbox, and monorepo where I build, experiment with, and showcase **vibe-coded web applications, modern utility tools, and interactive digital projects**.
+
+Every application inside this workspace is crafted with a focus on:
+- ⚡ **Modern Web Engineering:** Powered by React 19, TypeScript, Vite, and Tailwind CSS.
+- 🔒 **Privacy-First & Client-Side:** Heavy computations (file conversions, cryptography, QR parsing) run directly inside the browser using WebAssembly and client APIs.
+- 🎨 **Sleek Aesthetics:** Obsidian dark modes, glassmorphism, responsive mobile layouts, and snappy micro-animations.
 
 ```mermaid
 graph TD
-    Root["📂 VibeCoding Suite (Root)"]
-    Root --> FF["🌊 FileFlow (Next.js 15)"]
-    Root --> EC["✨ EmojiCrypt (React 19)"]
-    Root --> QX["📱 Qrix PWA (React 19 / Vite 7)"]
+    Workspace["📂 vibe-codeing (Creative Workspace)"]
+    Workspace --> FF["⚡ FileFlow<br/><i>In-Browser Converter, Compressor & Resizer</i>"]
+    Workspace --> QX["📱 Qrix<br/><i>PWA QR Toolkit, NFC Tap Card & Split Bill</i>"]
+    Workspace --> EC["🔐 EmojiCrypt<br/><i>8-Cipher Zero-Knowledge Cryptographic Studio</i>"]
+    Workspace --> More["✨ Next Vibe-Coded Project...<br/><i>(Coming Soon)</i>"]
 
-    subgraph "Core Technologies"
-        FF --> FF_Tech["FFmpeg WASM / Tesseract OCR / SheetJS"]
-        EC --> EC_Tech["AES-256-GCM / Obsidian Theme / Obfuscators"]
-        QX --> QX_Tech["ZBar WASM QR Scanner / Tap Card / Split Bill"]
-    end
-
-    style Root fill:#1e1e2e,stroke:#cba6f7,stroke-width:2px,color:#cdd6f4
-    style FF fill:#11111b,stroke:#89b4fa,stroke-width:2px,color:#cdd6f4
-    style EC fill:#11111b,stroke:#a6e3a1,stroke-width:2px,color:#cdd6f4
-    style QX fill:#11111b,stroke:#f9e2af,stroke-width:2px,color:#cdd6f4
+    style Workspace fill:#141C2E,stroke:#6366F1,stroke-width:2px,color:#FFFFFF
+    style FF fill:#0E1524,stroke:#38BDF8,stroke-width:2px,color:#FFFFFF
+    style QX fill:#0E1524,stroke:#F59E0B,stroke-width:2px,color:#FFFFFF
+    style EC fill:#0E1524,stroke:#10B981,stroke-width:2px,color:#FFFFFF
+    style More fill:#0E1524,stroke:#A855F7,stroke-width:2px,stroke-dasharray: 5 5,color:#A855F7
 ```
 
 ---
 
-## 📊 Projects Comparison
+## 🚀 Featured Apps & Projects
 
-| Project | Core Purpose | Technology Stack | Key Modules / Engines | Data Privacy Level |
+Here are the active projects currently built and hosted inside this workspace:
+
+---
+
+### 1. ⚡ [FileFlow](./FileFlow/README.md)
+> **In-browser file converter, live media compressor, image dimension resizer, and batch processing engine.**
+
+A zero-server file utility suite that processes documents, spreadsheets, images, and archives completely on your machine.
+- 🔄 **Universal Conversion:** Transcode between PNG, JPG, WEBP, PDF, DOCX, XLSX, CSV, TXT, MD, and HTML.
+- 🗜️ **Live Media Compressor:** Live projected output file size calculation (MB/KB) with real-time compression slider and visual preview.
+- 📐 **Pro Resizer:** Aspect-locked image resizing with 1-click percentage presets (25%, 50%, 75%, 150%, 200%).
+- 📦 **Mixed Batch Converter:** Upload mixed file types together, assign individual target formats or 1-click category presets, and download all as a single `.zip` bundle.
+- 📂 **ZIP Explorer:** Inspect and extract archive contents directly in the browser.
+
+👉 **Explore Project Docs & Details:** [FileFlow/README.md](./FileFlow/README.md)
+
+---
+
+### 2. 📱 [Qrix](./qrix/README.md)
+> **Mobile-first Progressive Web App (PWA) QR toolkit, NFC/vCard virtual business card creator, and UPI split-billing utility.**
+
+A feature-packed QR and contact toolkit with an Aurora glassmorphism UI.
+- ⚡ **WASM Camera Scanner:** Hardware-accelerated camera QR decoding using C++ ZBar compiled to WebAssembly.
+- 💳 **NFC / vCard Tap Card:** Design and export digital business cards with social links, bio, and direct contact saving.
+- 💸 **UPI Split-Billing:** Generate instant canvas-based payment QR codes dividing group tabs for standard UPI apps.
+- 📂 **Local Collections:** IndexedDB-backed scan history, favorites, and JSON database export/import.
+- 📲 **Installable PWA:** Works 100% offline and installs directly to iOS/Android home screens.
+
+👉 **Explore Project Docs & Details:** [qrix/README.md](./qrix/README.md)
+
+---
+
+### 3. 🔐 [EmojiCrypt](./EmojiCrypt/README.md)
+> **Military-grade zero-knowledge cryptographic studio that encrypts confidential text into deterministic emoji ciphers.**
+
+An encryption studio designed to disguise sensitive passwords and messages behind unsuspicious, customizable emoji representations.
+- 🛡️ **8 Cryptographic Ciphers:** AES-256, Blowfish (up to 448 bits), Triple DES (3DES), DES, Rabbit, Rabbit Legacy, RC4, and RC4Drop.
+- 🎭 **65-Token Bijective Emoji Space:** Fully reversible 1-to-1 deterministic mapping of Base64 ciphertext into Unicode emoji tokens.
+- 📱 **QR Scanner & Generator:** Export emoji ciphers to high-contrast QR codes or decode encrypted QR streams from webcam/images.
+- 🔒 **Security Utilities:** Configurable auto-clearing clipboard timeout and real-time password entropy analyzer.
+
+👉 **Explore Project Docs & Details:** [EmojiCrypt/README.md](./EmojiCrypt/README.md)
+
+---
+
+## 📊 Projects Overview
+
+| Application | Core Category | Primary Technologies | Data Handling | Project Docs |
 | :--- | :--- | :--- | :--- | :--- |
-| **🌊 FileFlow** | Local file processing, media conversion, compression & OCR | Next.js 15, React 19, TS, Tailwind v3 | FFmpeg WebAssembly, Tesseract.js, SheetJS, Terser | 🟢 **100% Client-Side** (No server uploads) |
-| **✨ EmojiCrypt** | Military-grade text encryption with fun presets | React 19, TS, Tailwind v3, Framer Motion | Crypto-JS (AES-256-GCM), Custom mapping presets | 🟢 **100% Client-Side** (Zero-Knowledge) |
-| **📱 Qrix** | PWA QR code kit, digital business card & UPI splitting | React 19, Vite 7, TS, Tailwind v4 | Zbar WASM, `qrcode.react`, `localforage` (IndexedDB) | 🟢 **100% Client-Side** (Offline-First PWA) |
-
----
-
-## 🔍 Project Breakdown
-
-### 1. 🌊 FileFlow
-> **Next-generation serverless media converter, compressor, document parser, and OCR engine.**
-
-FileFlow executes high-performance computation directly inside the browser sandbox using multithreaded WebAssembly. It bypasses upload bottlenecks entirely, delivering instant conversions.
-
-*   **⚡ Audio & Video Transcoding:** Powered by `@ffmpeg/ffmpeg` WebAssembly compilation for transcoding `MP4`, `WEBM`, `MP3`, `WAV`, and `OGG` without network transit.
-*   **📷 Optical Character Recognition (OCR):** Uses `tesseract.js` to run on-device character recognition to extract editable text from raw images.
-*   **📄 Document & Spreadsheet Parsers:** Integrates `pdfjs-dist`, `jspdf`, and `xlsx` (SheetJS) to convert and restructure spreadsheets, markdown files, and PDFs locally.
-*   **📦 Batch ZIP Assembly:** Compress multiple documents, minified assets, or media simultaneously, exporting them in a single client-generated ZIP.
-
-> [!IMPORTANT]
-> Because FileFlow uses multi-threaded WebAssembly, the hosting environment must configure custom HTTP security headers:
-> - `Cross-Origin-Opener-Policy: same-origin`
-> - `Cross-Origin-Embedder-Policy: require-corp`
-> Without these headers, the browser will block `SharedArrayBuffer` operations, disabling FFmpeg WASM functions.
-
----
-
-### 2. ✨ EmojiCrypt
-> **Obfuscate military-grade AES-256-GCM ciphertexts into unsuspicious representations.**
-
-EmojiCrypt merges state-of-the-art Web Cryptography concepts with premium visual interfaces. It lets you disguise encrypted payloads behind four distinct obfuscation structures.
-
-*   **🔒 High-Security Encryption:** Executes zero-knowledge AES-256-GCM cipher algorithms locally inside the user's browser via Crypto-JS.
-*   **🎭 Obfuscation maps:**
-    1.  **Emojis:** Disguises your cipher block behind standard emojis.
-    2.  **Numbers:** Translates ciphertext into what appears to be numerical coordinates or serial parameters.
-    3.  **Mix Alphabets:** Shifts characters into randomized upper/lowercase sets.
-    4.  **Words:** Generates seemingly random English dictionary sequences (e.g. `stone shield tree breeze`).
-*   **💎 Obsidian & Aurora Theme:** Responsive design built with dynamic, glowing glassmorphic canvas grids, morphing vaults, and Framer Motion spring physics.
-*   **📋 Security Utilities:** Auto-wipes the device clipboard after copying decrypted data to prevent local snooping.
-
----
-
-### 3. 📱 Qrix
-> **Offline-first PWA utility for custom QR builds, UPI payment splits, and NFC virtual profiles.**
-
-Qrix is designed for fast daily operations. By running as a Progressive Web App, it functions completely offline and can be installed as a native app on iOS or Android devices.
-
-*   **⚡ Hardware-Accelerated Scanner:** Integrates C++-compiled `@undecaf/zbar-wasm` and `qr-scanner` for real-time camera scanning.
-*   **💳 NFC Tap Card (vCard Profile):** Generates clean, responsive virtual business card dashboards containing profile images, social URLs, and bios. Includes vCard file exports for instant contacts database saving.
-*   **💸 UPI Split-Bill Calculator:** Enter group costs and split numbers; Qrix immediately generates a canvas-based UPI QR code. Scanning the QR prompts other users to pay their exact split share to the target UPI ID.
-*   **📂 Structured Database:** Uses local IndexedDB instances via `localforage` to store history logs, collections, favorites, and statistics locally.
+| **⚡ FileFlow** | File Conversion & Media Utilities | React 19, Vite 8, Tailwind v4, PDF.js, SheetJS, Docx, JSZip | 🟢 100% In-Browser (Zero Uploads) | 📖 [FileFlow Docs](./FileFlow/README.md) |
+| **📱 Qrix** | PWA QR Toolkit & Contact Cards | React 19, Vite 7, Tailwind v4, ZBar WASM, LocalForage | 🟢 100% Client-Side (Offline PWA) | 📖 [Qrix Docs](./qrix/README.md) |
+| **🔐 EmojiCrypt** | Zero-Knowledge Cryptography | React 19, Vite 6, Tailwind CSS, Crypto-JS (8 Ciphers), QR | 🟢 100% Zero-Knowledge | 📖 [EmojiCrypt Docs](./EmojiCrypt/README.md) |
 
 ---
 
 ## ⚙️ Quick Start
 
-Ensure you have [Node.js](https://nodejs.org/) installed (v18.17.0+ recommended) along with standard terminal tooling.
+You can run and test any application from this workspace locally:
 
-### 1. Clone the Repository
+### Prerequisites
+- [Node.js](https://nodejs.org/) (v18 or higher)
+- Standard package manager (`npm`, `yarn`, or `pnpm`)
+
+### 1. Clone the Workspace
 ```bash
 git clone https://github.com/akhilbehara999/vibecodeing.git
 cd vibecodeing
 ```
 
-### 2. Launch FileFlow
+### 2. Run Any App Locally
+
+#### ⚡ Launch FileFlow
 ```bash
 cd FileFlow
 npm install
 npm run dev
-# Running local preview at http://localhost:3000
+# Running on http://localhost:5173
 ```
 
-### 3. Launch EmojiCrypt
+#### 📱 Launch Qrix
 ```bash
-cd ../EmojiCrypt
+cd qrix
 npm install
 npm run dev
-# Running local preview at http://localhost:5173
+# Running on http://localhost:5173
 ```
 
-### 4. Launch Qrix
+#### 🔐 Launch EmojiCrypt
 ```bash
-cd ../qrix
+cd EmojiCrypt
 npm install
 npm run dev
-# Running local preview at http://localhost:5173
+# Running on http://localhost:5173
 ```
 
 ---
 
-## 👨‍💻 Developer Information
+## 👨‍💻 Developer Profile
 
 <div align="center">
   <img src="https://img.shields.io/badge/Status-B.Tech_4th_Year_Student-blue?style=for-the-badge" alt="Academic Level" />
@@ -163,14 +167,14 @@ npm run dev
 - **Academic Level:** B.Tech 4th Year Student (Artificial Intelligence & Data Science)
 - **Department:** Artificial Intelligence & Data Science (AI & DS)
 - **Institution:** Chaitanya Engineering College, Kommadi, Visakhapatnam
-- **Portfolio:** [akhilbehara999.github.io/my-portfolio](https://akhilbehara999.github.io/my-portfolio/)
+- **Portfolio:** [https://akhil-portfolio-rho.vercel.app/](https://akhil-portfolio-rho.vercel.app/)
 
 ---
 
 ## 🤝 Contributing & License
 
-This workspace is fully open-source and released under the **MIT License**. Check individual folders for specific license details and file arrangements. Pull requests, issue templates, and feedback are always appreciated.
+This workspace is open-source under the **MIT License**. Feel free to fork, experiment, submit ideas, or open pull requests!
 
 <div align="center">
-  <p>Created with 💖, TypeScript, and WebAssembly by Akhil Behara</p>
+  <p>Vibe-coded with 💖, TypeScript, WebAssembly, and modern web tech by <strong>Akhil Behara</strong></p>
 </div>
