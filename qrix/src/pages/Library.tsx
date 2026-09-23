@@ -8,7 +8,7 @@ import {
 import {
   getScannedHistory, getCreatedHistory,
   deleteScannedQR, deleteCreatedQR, saveCreatedQR,
-  updateScannedQR, saveScannedQR
+  updateScannedQR
 } from '../utils/storage';
 import { COLLECTIONS } from '../utils/categorization';
 import type { ScannedQR, CreatedQR } from '../types';
@@ -282,7 +282,7 @@ const Library: React.FC = () => {
                           }
                           if (item.type === 'vcard' || item.type === 'contact') {
                             const vcard = parseVCard(item.content);
-                            return vcard.name || 'Contact';
+                            return vcard?.name || 'Contact';
                           }
                           return item.content;
                         })()}
@@ -402,7 +402,7 @@ const CollectionItemCard: React.FC<{
                     }
                     if (item.type === 'vcard' || item.type === 'contact') {
                       const vcard = parseVCard(item.content);
-                      return vcard.name || 'Contact';
+                      return vcard?.name || 'Contact';
                     }
                     return item.content;
                   })()}

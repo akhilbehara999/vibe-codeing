@@ -1,7 +1,7 @@
 import { useState, useMemo } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import {
-  ChevronLeft, Copy, Share2, ExternalLink, Mail,
+  ChevronLeft, ChevronRight, Copy, Share2, ExternalLink, Mail,
   Wifi, User, FileText, Globe, Check, Phone, Download,
   IndianRupee, CreditCard, Instagram, Linkedin, Github, MessageSquare
 } from 'lucide-react';

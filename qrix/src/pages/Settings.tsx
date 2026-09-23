@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import {
   Moon, Sun, Monitor, Trash2, Info,
   ChevronRight, Shield, Github, Download, Clock,
-  Smartphone, Share, PlusSquare, X, QrCode
+  Smartphone, Share, PlusSquare, X, QrCode, Check
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useTheme } from '../context/ThemeContext';

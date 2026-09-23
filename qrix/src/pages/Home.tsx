@@ -225,7 +225,7 @@ const Home: React.FC = () => {
                           }
                           if (scan.type === 'vcard' || scan.type === 'contact') {
                             const vcard = parseVCard(scan.content);
-                            return vcard.name || 'Contact';
+                            return vcard?.name || 'Contact';
                           }
                           return scan.content;
                         })()}

@@ -4,7 +4,7 @@ import { QRCodeCanvas } from 'qrcode.react';
 import {
   Type, Globe, Mail, Wifi, User, Settings,
   FileImage, FileText as FilePdf,
-  Check, Palette, ArrowRightLeft
+  Check, Palette
 } from 'lucide-react';
 import { jsPDF } from 'jspdf';
 import { saveAs } from 'file-saver';
