@@ -6,7 +6,7 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, '.', '');
 
   return {
-    base: "/EmojiCrypt/",   // <-- REQUIRED for GitHub Pages
+    base: '/',
 
     server: {
       port: 3000,
