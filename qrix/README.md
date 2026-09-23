@@ -14,6 +14,13 @@
     </a>
     <img src="https://img.shields.io/badge/WebAssembly-WASM-654FF0.svg?style=for-the-badge&logo=webassembly" alt="WebAssembly" />
     <img src="https://img.shields.io/badge/PWA-Ready-orange.svg?style=for-the-badge&logo=progressive-web-apps" alt="PWA" />
+    <a href="https://qrix-three.vercel.app/">
+      <img src="https://img.shields.io/badge/Live%20Demo-Vercel-black.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+    </a>
+  </p>
+
+  <p>
+    🚀 <strong>Live Demo:</strong> <a href="https://qrix-three.vercel.app/">https://qrix-three.vercel.app/</a>
   </p>
 </div>
 

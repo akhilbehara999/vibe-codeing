@@ -71,6 +71,7 @@ A zero-server file utility suite that processes documents, spreadsheets, images,
 - 📦 **Mixed Batch Converter:** Upload mixed file types together, assign individual target formats or 1-click category presets, and download all as a single `.zip` bundle.
 - 📂 **ZIP Explorer:** Inspect and extract archive contents directly in the browser.
 
+🚀 **Live Demo:** [https://fileflow-black.vercel.app/](https://fileflow-black.vercel.app/)  
 👉 **Explore Project Docs & Details:** [FileFlow/README.md](./FileFlow/README.md)
 
 ---
@@ -85,6 +86,7 @@ A feature-packed QR and contact toolkit with an Aurora glassmorphism UI.
 - 📂 **Local Collections:** IndexedDB-backed scan history, favorites, and JSON database export/import.
 - 📲 **Installable PWA:** Works 100% offline and installs directly to iOS/Android home screens.
 
+🚀 **Live Demo:** [https://qrix-three.vercel.app/](https://qrix-three.vercel.app/)  
 👉 **Explore Project Docs & Details:** [qrix/README.md](./qrix/README.md)
 
 ---
@@ -98,17 +100,18 @@ An encryption studio designed to disguise sensitive passwords and messages behin
 - 📱 **QR Scanner & Generator:** Export emoji ciphers to high-contrast QR codes or decode encrypted QR streams from webcam/images.
 - 🔒 **Security Utilities:** Configurable auto-clearing clipboard timeout and real-time password entropy analyzer.
 
+🚀 **Live Demo:** [https://emojicrypt-gamma.vercel.app/](https://emojicrypt-gamma.vercel.app/)  
 👉 **Explore Project Docs & Details:** [EmojiCrypt/README.md](./EmojiCrypt/README.md)
 
 ---
 
 ## 📊 Projects Overview
 
-| Application | Core Category | Primary Technologies | Data Handling | Project Docs |
+| Application | Core Category | Primary Technologies | Live Demo | Project Docs |
 | :--- | :--- | :--- | :--- | :--- |
-| **⚡ FileFlow** | File Conversion & Media Utilities | React 19, Vite 8, Tailwind v4, PDF.js, SheetJS, Docx, JSZip | 🟢 100% In-Browser (Zero Uploads) | 📖 [FileFlow Docs](./FileFlow/README.md) |
-| **📱 Qrix** | PWA QR Toolkit & Contact Cards | React 19, Vite 7, Tailwind v4, ZBar WASM, LocalForage | 🟢 100% Client-Side (Offline PWA) | 📖 [Qrix Docs](./qrix/README.md) |
-| **🔐 EmojiCrypt** | Zero-Knowledge Cryptography | React 19, Vite 6, Tailwind CSS, Crypto-JS (8 Ciphers), QR | 🟢 100% Zero-Knowledge | 📖 [EmojiCrypt Docs](./EmojiCrypt/README.md) |
+| **⚡ FileFlow** | File Conversion & Media Utilities | React 19, Vite 8, Tailwind v4, PDF.js, SheetJS, Docx, JSZip | [fileflow-black.vercel.app](https://fileflow-black.vercel.app/) | 📖 [FileFlow Docs](./FileFlow/README.md) |
+| **📱 Qrix** | PWA QR Toolkit & Contact Cards | React 19, Vite 7, Tailwind v4, ZBar WASM, LocalForage | [qrix-three.vercel.app](https://qrix-three.vercel.app/) | 📖 [Qrix Docs](./qrix/README.md) |
+| **🔐 EmojiCrypt** | Zero-Knowledge Cryptography | React 19, Vite 6, Tailwind CSS, Crypto-JS (8 Ciphers), QR | [emojicrypt-gamma.vercel.app](https://emojicrypt-gamma.vercel.app/) | 📖 [EmojiCrypt Docs](./EmojiCrypt/README.md) |
 
 ---
 

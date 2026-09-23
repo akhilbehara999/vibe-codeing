@@ -14,6 +14,13 @@
     </a>
     <img src="https://img.shields.io/badge/Privacy-100%25%20Zero--Knowledge-43C98B.svg?style=for-the-badge&logo=shield&logoColor=white" alt="Zero-Knowledge" />
     <img src="https://img.shields.io/badge/Ciphers-8%20Engines-9B7BFF.svg?style=for-the-badge" alt="8 Ciphers" />
+    <a href="https://emojicrypt-gamma.vercel.app/">
+      <img src="https://img.shields.io/badge/Live%20Demo-Vercel-black.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+    </a>
+  </p>
+
+  <p>
+    🚀 <strong>Live Demo:</strong> <a href="https://emojicrypt-gamma.vercel.app/">https://emojicrypt-gamma.vercel.app/</a>
   </p>
 </div>
 
